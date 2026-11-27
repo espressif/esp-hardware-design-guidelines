@@ -216,6 +216,8 @@ For the remaining capacitor circuits, please refer to :ref:`fig-chip-core-schema
 
        {IDF_TARGET_NAME} Schematic for RTC Power Supply Pin
 
+.. _schematic-checklist-chip-power-up-reset:
+
 Chip Power-up and Reset Timing
 ----------------------------------------
 
@@ -316,6 +318,10 @@ Table :ref:`tab-chip-timing` provides the specific timing requirements.
         - Unstable power supply, such as in photovoltaic power generation.
 
       Then, the RC circuit alone may not meet the timing requirements, which may prevent the chip from entering normal operating mode or cause flash erase operations to occasionally fail to complete. In this case, please reserve a power monitor chip to reset the chip when the power supply is abnormal, and the threshold of the power monitor chip is recommended to be around 3.0 V.
+
+    .. only:: esp32s3
+
+        - When using the ADC function, note that the power-up timing of ADC GPIOs may affect chip startup. For details, see Section :ref:`schematic-checklist-adc`.
 
 .. only:: esp32 or esp32s3 or esp32s2 or esp32c5 or esp32c61
 

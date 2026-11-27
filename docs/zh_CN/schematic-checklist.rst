@@ -216,6 +216,8 @@
 
        {IDF_TARGET_NAME} 系列芯片 RTC 电源电路图
 
+.. _schematic-checklist-chip-power-up-reset:
+
 上电时序与复位
 ----------------
 
@@ -318,6 +320,10 @@
         - 供电电源不稳定，例如光伏发电。
 
       此时，仅仅只有 RC 电路不一定能够满足时序要求，有概率会导致芯片无法进入正常的工作模式或者 flash 擦除操作可能偶尔无法彻底完成从而出现问题。此时，请预留电源监控芯片，保证在电源异常的情况下可以复位芯片，电源监控芯片的阈值建议 3.0 V 左右。
+
+    .. only:: esp32s3
+
+        - 使用 ADC 功能时，请注意 ADC GPIO 的上电时序可能会影响芯片启动。详情请参考章节 :ref:`schematic-checklist-adc`。
 
 .. only:: esp32 or esp32s3 or esp32s2 or esp32c5 or esp32c61
 

@@ -1,10 +1,16 @@
 .. list-table:: 修订历史
    :header-rows: 1
    :widths: 2 1 7
+   :class: longtable
 
    * - 日期
      - 版本
      - 发布说明
+   * - 2026-11-27
+     - v1.9
+     -  - :doc:`../schematic-checklist`
+            - 章节 :ref:`schematic-checklist-chip-power-up-reset` 和 :ref:`schematic-checklist-adc`：新增 ADC GPIO 上电时序要求
+            - 章节 :ref:`schematic-checklist-flash-psram`：更新芯片型号及 GPIO 占用说明
    * - 2025-07-03
      - v1.8
      -  - :doc:`../schematic-checklist`

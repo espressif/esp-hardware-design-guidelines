@@ -1,10 +1,16 @@
 .. list-table:: Revision History
    :header-rows: 1
    :widths: 2 1 7
+   :class: longtable
 
    * - Date
      - Version
      - Release Notes
+   * - 2026-11-27
+     - v1.9
+     -  - :doc:`../schematic-checklist`
+            - Sections :ref:`schematic-checklist-chip-power-up-reset` and :ref:`schematic-checklist-adc`: Added ADC GPIO power-up timing requirements
+            - Section :ref:`schematic-checklist-flash-psram`: Updated chip variants and GPIO usage descriptions
    * - 2025-07-03
      - v1.8
      -  - :doc:`../schematic-checklist`

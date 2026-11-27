@@ -138,8 +138,8 @@ documents:
       document_type: guide # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: guide
       document_status: active
-      version: v1.8 # or specific version number
-      revision_date: 2025-07-03
+      version: v1.9 # or specific version number
+      revision_date: 2026-11-27
       language: en # or cn
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/index.html
@@ -166,8 +166,8 @@ documents:
       document_type: guide # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: guide
       document_status: active
-      version: v1.8 # or specific version number
-      revision_date: 2025-07-03 # or generate automatically?
+      version: v1.9 # or specific version number
+      revision_date: 2026-11-27 # or generate automatically?
       language: cn # or en
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-hardware-design-guidelines/zh_CN/latest/esp32s3/index.html
