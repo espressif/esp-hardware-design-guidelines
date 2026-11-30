@@ -5,6 +5,10 @@
    * - 日期
      - 版本
      - 发布说明
+   * - 2026-11-30
+     - v2.1
+     - - :doc:`../schematic-checklist-esp32p4`
+           - 章节 :ref:`internal-voltage-regulators`：从经验证的 DCDC 型号中删除 SY8088
    * - 2026-11-12
      - v2.0
      - - :doc:`../schematic-checklist-esp32p4`

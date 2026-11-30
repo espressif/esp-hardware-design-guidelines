@@ -40,7 +40,7 @@ The VDD_HP_0/1/2/3 is powered by an external DC-DC converter (DCDC), with the fo
   - Chip revisions v1.0 and v1.3 (**not recommended for new designs**): Reserve the pads so the circuit remains compatible with revisions v3.0 and later, but do not populate the components.
   - Chip revisions v3.0 and later: The two 499 kΩ feedback resistors and one 22 pF feedforward capacitor must be populated.
 
-You must use a verified DCDC model: ETA3485, SY8088, RY3420, BL8028, LP3219, or TLV62569DBVR.
+You must use a verified DCDC model: ETA3485, RY3420, BL8028, LP3219, or TLV62569DBVR.
 
 .. attention::
 
