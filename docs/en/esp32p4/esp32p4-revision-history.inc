@@ -5,7 +5,7 @@
    * - Date
      - Version
      - Release Notes
-   * - 2026-11-30
+   * - 2026-12-04
      - v2.1
      - - :doc:`../schematic-checklist-esp32p4`
            - Section :ref:`internal-voltage-regulators`: Removed SY8088 from the verified DCDC models
